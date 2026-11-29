@@ -27,6 +27,11 @@ export default function Navbar() {
       return
     }
 
+    if (id === "galeria") {
+      navigate("/galeria")
+      return
+    }
+
     if (id === "home" && pathname !== "/") {
       navigate("/")
       return

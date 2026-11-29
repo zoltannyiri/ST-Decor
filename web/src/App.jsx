@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'motion/react'
 import WelcomePage from './pages/WelcomePage'
 import HomePage from './pages/HomePage'
 import AboutPage from './pages/AboutPage'
+import GalleryPage from './pages/GalleryPage'
 import Navbar from './components/Navbar'
 
 function App() {
@@ -58,6 +59,7 @@ function App() {
           }
         />
         <Route path="/rolam" element={<AboutPage />} />
+        <Route path="/galeria" element={<GalleryPage />} />
       </Routes>
     </Router>
   )
