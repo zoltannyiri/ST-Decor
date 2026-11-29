@@ -32,6 +32,11 @@ export default function Navbar() {
       return
     }
 
+    if (id === "blog") {
+      navigate("/blog")
+      return
+    }
+
     if (id === "home" && pathname !== "/") {
       navigate("/")
       return

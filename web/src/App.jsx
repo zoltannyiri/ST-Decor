@@ -7,6 +7,8 @@ import WelcomePage from './pages/WelcomePage'
 import HomePage from './pages/HomePage'
 import AboutPage from './pages/AboutPage'
 import GalleryPage from './pages/GalleryPage'
+import BlogPage from './pages/BlogPage'
+import BlogPostPage from './pages/BlogPostPage'
 import Navbar from './components/Navbar'
 
 function App() {
@@ -60,6 +62,8 @@ function App() {
         />
         <Route path="/rolam" element={<AboutPage />} />
         <Route path="/galeria" element={<GalleryPage />} />
+        <Route path="/blog" element={<BlogPage />} />
+        <Route path="/blog/:slug" element={<BlogPostPage />} />
       </Routes>
     </Router>
   )
