@@ -5,11 +5,12 @@ import { motion, AnimatePresence } from 'motion/react'
 
 import WelcomePage from './pages/WelcomePage'
 import HomePage from './pages/HomePage'
+import AboutPage from './pages/AboutPage'
 import Navbar from './components/Navbar'
 
 function App() {
 
-  const [showWelcome, setShowWelcome] = useState(true)
+  const [showWelcome, setShowWelcome] = useState(window.location.pathname === '/')
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -56,6 +57,7 @@ function App() {
             </div>
           }
         />
+        <Route path="/rolam" element={<AboutPage />} />
       </Routes>
     </Router>
   )

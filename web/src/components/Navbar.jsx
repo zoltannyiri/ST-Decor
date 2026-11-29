@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "motion/react"
+import { useNavigate, useLocation } from "react-router-dom"
 
 const menuItems = [
   { id: "home", label: "Kezdőlap" },
@@ -15,12 +16,28 @@ export default function Navbar() {
   const [language, setLanguage] = useState("HU")
   const [isScrolled, setIsScrolled] = useState(false)
 
+  const navigate = useNavigate()
+  const { pathname } = useLocation()
+
   const scrollTo = (id) => {
-    document.getElementById(id)?.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    })
     setMenuOpen(false)
+
+    if (id === "rolam") {
+      navigate("/rolam")
+      return
+    }
+
+    if (id === "home" && pathname !== "/") {
+      navigate("/")
+      return
+    }
+
+    const el = document.getElementById(id)
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "start" })
+    } else if (pathname !== "/") {
+      navigate("/")
+    }
   }
 
   useEffect(() => {
@@ -39,7 +56,7 @@ export default function Navbar() {
 
   return (
     <motion.header
-      initial={{ opacity: 0, y: -20 }}
+      initial={pathname === "/" ? { opacity: 0, y: -20 } : false}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
       className={`
