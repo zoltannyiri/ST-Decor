@@ -5,15 +5,17 @@ import { useNavigate, useLocation } from "react-router-dom"
 
 const menuItems = [
   { id: "home", label: "Kezdőlap" },
-  { id: "rolam", label: "Rólam" },
+  { id: "dekorfal", label: "Dekorfal" },
+  { id: "workshop", label: "Workshop" },
+  { id: "felnottkepzes", label: "Felnőttképzés" },
   { id: "galeria", label: "Galéria" },
-  { id: "blog", label: "Blog" },
+  { id: "rolam", label: "Rólam" },
+  // { id: "blog", label: "Blog" },
   { id: "kapcsolat", label: "Kapcsolat" },
 ]
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [language, setLanguage] = useState("HU")
   const [isScrolled, setIsScrolled] = useState(false)
 
   const navigate = useNavigate()
