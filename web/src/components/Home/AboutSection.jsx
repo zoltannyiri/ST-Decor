@@ -54,7 +54,7 @@ export default function AboutSection() {
           <div className="mt-6 space-y-5 text-[15px] leading-[1.9] text-[#64748b] sm:text-base">
             <p>
               Ezek a típusú falak nálunk is egyre népszerűbbek, aminek én személy szerint nagyon örülök!
-              Különleges atmoszférát teremtenek bármilyen térben kézzel festett, egyedi mintázatukkal
+              Különleges atmoszférát teremtenek bármilyen térben a kézzel festett, egyedi mintázatukkal
               ,különlegesen fénylő, fal síkjából előbukkanó részleteikkel.
             </p>
           </div>

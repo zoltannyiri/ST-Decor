@@ -1,15 +1,25 @@
-import AboutSection from "../components/Home/AboutSection"
 import HeroHeader from "../components/Home/HeroHeader"
-import TestimonalsSection from "../components/Home/TestimonialsSection"
+import PathsSection from "../components/Home/PathsSection"
+import TrustBarSection from "../components/Home/TrustBarSection"
+import SelectedWorksSection from "../components/Home/SelectedWorksSection"
+import UpcomingDatesSection from "../components/Home/UpcomingDatesSection"
+import TestimonialsSection from "../components/Home/TestimonialsSection"
+import ShortAboutSection from "../components/Home/ShortAboutSection"
 import FaqSection from "../components/Home/FaqSection"
+import ContactSection from "../components/Home/ContactSection"
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf]">
+    <div className="min-h-screen bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf] pb-20 lg:pb-0">
       <HeroHeader />
-      <AboutSection />
-      <TestimonalsSection />
+      <PathsSection />
+      <TrustBarSection />
+      <SelectedWorksSection />
+      <UpcomingDatesSection />
+      <TestimonialsSection />
+      <ShortAboutSection />
       <FaqSection />
+      <ContactSection showSocials />
     </div>
   )
 }

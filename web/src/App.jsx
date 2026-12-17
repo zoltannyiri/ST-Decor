@@ -10,6 +10,7 @@ import GalleryPage from './pages/GalleryPage'
 import BlogPage from './pages/BlogPage'
 import BlogPostPage from './pages/BlogPostPage'
 import Navbar from './components/Navbar'
+import MobileActionBar from './components/Home/MobileActionBar'
 
 function App() {
 
@@ -26,7 +27,10 @@ function App() {
   return (
     <Router>
       {!showWelcome && (
-        <Navbar />
+        <>
+          <Navbar />
+          <MobileActionBar />
+        </>
       )}
       <Routes>
         <Route
