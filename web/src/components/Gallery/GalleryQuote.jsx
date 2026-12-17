@@ -10,7 +10,7 @@ export default function GalleryQuote() {
         preserveAspectRatio="none"
         aria-hidden="true"
       >
-        <path d="M0 0 H1920 V45 Q960 255 0 45 Z" fill="#ffffff" />
+        <path d="M0 0 H1920 V45 Q960 255 0 45 Z" fill="#fdfaf5" />
       </svg>
 
       <div className="pointer-events-none absolute -left-32 top-24 h-80 w-80 rounded-full bg-[#c39d4a]/10 blur-[100px]" />
@@ -22,7 +22,7 @@ export default function GalleryQuote() {
         transition={{ duration: 0.7 }}
         className="relative mx-auto max-w-3xl text-center"
       >
-        <p className="font-garamond text-3xl italic leading-snug text-[#18263c] sm:text-4xl">
+        <p className="font-display text-3xl italic leading-snug text-[#18263c] sm:text-4xl">
           „Háromféle reakció létezik az alkotásokra: igen, nem és hűha.
           <span className="mt-2 block text-[#b39361]">A hűha a cél!”</span>
         </p>

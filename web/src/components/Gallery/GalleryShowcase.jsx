@@ -27,9 +27,9 @@ export default function GalleryShowcase() {
   return (
     <section
       id="kepek"
-      className="relative overflow-hidden bg-linear-to-b from-[#eee8df] via-[#f3f6fa] to-[#e8eff7] px-6 pb-32 pt-6 lg:pb-44"
+      className="relative overflow-hidden bg-linear-to-b from-[#eee8df] via-[#f6f1e8] to-[#eee6d9] px-6 pb-32 pt-6 lg:pb-44"
     >
-      <div className="pointer-events-none absolute -right-40 top-40 h-[480px] w-[480px] rounded-full bg-[#dcebff]/50 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-40 h-[480px] w-[480px] rounded-full bg-[#ebe0cf]/50 blur-[120px]" />
       <div className="pointer-events-none absolute -left-40 bottom-40 h-[420px] w-[420px] rounded-full bg-[#c39d4a]/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-5xl">

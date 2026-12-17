@@ -12,10 +12,10 @@ export default function GalleryHero() {
   return (
     <section
       id="home"
-      className="relative isolate w-full overflow-hidden bg-linear-to-br from-white via-[#f3f8ff] to-[#dcebff] pb-24 pt-32 lg:pb-36 lg:pt-36"
+      className="relative isolate w-full overflow-hidden bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf] pb-24 pt-32 lg:pb-36 lg:pt-36"
     >
       <div className="pointer-events-none absolute -left-32 top-24 h-96 w-96 rounded-full bg-[#eee8df]/70 blur-[100px]" />
-      <div className="pointer-events-none absolute -right-32 top-40 h-96 w-96 rounded-full bg-[#dcebff]/70 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 top-40 h-96 w-96 rounded-full bg-[#ebe0cf]/70 blur-[100px]" />
 
       {/* Felső kéthasábos rész: profil3.webp + bevezető */}
       <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 lg:px-10">
@@ -42,9 +42,9 @@ export default function GalleryHero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.35, ease: "easeOut" }}
-            className="absolute -bottom-4 right-3 flex items-center gap-3 rounded-2xl border border-[#e8edf3] bg-white/95 px-4 py-3 shadow-[0_14px_35px_rgba(24,38,60,0.12)] backdrop-blur sm:-right-5 sm:px-5"
+            className="absolute -bottom-4 right-3 flex items-center gap-3 rounded-2xl border border-[#ebe3d5] bg-white/95 px-4 py-3 shadow-[0_14px_35px_rgba(24,38,60,0.12)] backdrop-blur sm:-right-5 sm:px-5"
           >
-            <span className="font-garamond text-3xl italic leading-none text-[#c39d4a]">
+            <span className="font-display text-3xl italic leading-none text-[#c39d4a]">
               {galleryImages.length}
             </span>
             <span className="text-[10px] font-semibold uppercase leading-snug tracking-[0.18em] text-[#18263c]">
@@ -68,7 +68,7 @@ export default function GalleryHero() {
             </span>
           </div>
 
-          <h1 className="font-garamond text-[clamp(2.6rem,5.2vw,4.4rem)] leading-[1.05] tracking-[-0.035em] text-[#18263c]">
+          <h1 className="font-display text-[clamp(2.6rem,5.2vw,4.4rem)] leading-[1.05] tracking-[-0.035em] text-[#18263c]">
             Dekorfalak
             <span className="block italic text-[#b39361]">képekben</span>
           </h1>
@@ -138,7 +138,7 @@ export default function GalleryHero() {
         preserveAspectRatio="none"
         aria-hidden="true"
       >
-        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#ffffff" />
+        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#fdfaf5" />
       </svg>
     </section>
   )

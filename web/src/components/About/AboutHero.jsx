@@ -4,7 +4,7 @@ export default function AboutHero() {
   return (
     <section
       id="home"
-      className="relative isolate w-full overflow-hidden bg-linear-to-br from-white via-[#f3f8ff] to-[#dcebff]"
+      className="relative isolate w-full overflow-hidden bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf]"
     >
       <div className="pointer-events-none absolute -left-32 top-32 h-96 w-96 rounded-full bg-[#eee8df]/60 blur-[100px]" />
 
@@ -22,7 +22,7 @@ export default function AboutHero() {
             </span>
           </div>
 
-          <h1 className="font-garamond text-[clamp(2.4rem,4.5vw,4rem)] leading-[1.08] tracking-[-0.035em] text-[#18263c]">
+          <h1 className="font-display text-[clamp(2.4rem,4.5vw,4rem)] leading-[1.08] tracking-[-0.035em] text-[#18263c]">
             Kedves látogató!
             <span className="block italic text-[#b39361]">Stipkovits Tímea vagyok.</span>
           </h1>
@@ -45,7 +45,7 @@ export default function AboutHero() {
           className="relative order-1 mx-auto w-full max-w-md lg:order-2 lg:max-w-none"
         >
           <div className="absolute -bottom-5 -right-5 h-full w-full rounded-[28px] border border-[#c39d4a]/40" />
-          <div className="relative overflow-hidden rounded-[28px] bg-[#c8d7e8] shadow-[0_22px_60px_rgba(24,38,60,0.15)]">
+          <div className="relative overflow-hidden rounded-[28px] bg-[#e3d8c6] shadow-[0_22px_60px_rgba(24,38,60,0.15)]">
             <img
               src="/profil2.webp"
               alt="Stipkovits Tímea, az ST Design Decor alapítója"
@@ -61,7 +61,7 @@ export default function AboutHero() {
         preserveAspectRatio="none"
         aria-hidden="true"
       >
-        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#ffffff" />
+        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#fdfaf5" />
       </svg>
     </section>
   )

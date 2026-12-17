@@ -19,10 +19,10 @@ export default function AboutFavorites() {
         preserveAspectRatio="none"
         aria-hidden="true"
       >
-        <path d="M0 0 H1920 V45 Q960 255 0 45 Z" fill="#ffffff" />
+        <path d="M0 0 H1920 V45 Q960 255 0 45 Z" fill="#fdfaf5" />
       </svg>
 
-      <div className="pointer-events-none absolute -right-40 top-10 h-[420px] w-[420px] rounded-full bg-[#dcebff]/30 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-10 h-[420px] w-[420px] rounded-full bg-[#ebe0cf]/30 blur-[120px]" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <motion.div
@@ -38,7 +38,7 @@ export default function AboutFavorites() {
             </span>
           </div>
 
-          <h2 className="font-garamond text-4xl leading-[1.15] text-[#18263c] sm:text-5xl">
+          <h2 className="font-display text-4xl leading-[1.15] text-[#18263c] sm:text-5xl">
             Amit a legszívesebben <span className="italic text-[#b39361]">készítek</span>
           </h2>
 
@@ -59,7 +59,7 @@ export default function AboutFavorites() {
           {favorites.map((item) => (
             <li
               key={item}
-              className="flex items-center gap-3 rounded-2xl border border-[#e8edf3] bg-white px-5 py-5 text-[15px] font-medium text-[#18263c] shadow-[0_10px_30px_rgba(24,38,60,0.06)]"
+              className="flex items-center gap-3 rounded-2xl border border-[#ebe3d5] bg-white px-5 py-5 text-[15px] font-medium text-[#18263c] shadow-[0_10px_30px_rgba(24,38,60,0.06)]"
             >
               <span className="h-px w-5 shrink-0 bg-[#c39d4a]" />
               {item}

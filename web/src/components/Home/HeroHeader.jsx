@@ -2,7 +2,7 @@
 
 export default function HeroHeader({ children }) {
   return (
-    <section id="home" className=" relative isolate w-full overflow-hidden bg-linear-to-br from-white via-[#f3f8ff] to-[#dcebff] " >
+    <section id="home" className=" relative isolate w-full overflow-hidden bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf] " >
       {/* Bal oldal - szöveges tartalom */}
       <div className=" relative z-10 mx-auto flex min-h-[420px] max-w-7xl  px-6 pt-[300px] pb-12 lg:min-h-[780px] lg:px-0 lg:pt-44 lg:pb-24">
         
@@ -19,7 +19,7 @@ export default function HeroHeader({ children }) {
               </div>
 
               {/* Főcím */}
-              <h1 className="max-w-xl font-garamond text-[clamp(2.3rem,4vw,3.8rem)] leading-[1.08] tracking-[-0.035em] text-[#18263c]">
+              <h1 className="max-w-xl font-display text-[clamp(2.3rem,4vw,3.8rem)] leading-[1.08] tracking-[-0.035em] text-[#18263c]">
                 Álmodd újra
                 <span className="block italic text-[#b39361]">
                   otthonod falait!
@@ -73,13 +73,13 @@ export default function HeroHeader({ children }) {
 
       {/* Jobb oldal - képhely */}
       <div className="absolute top-20 right-0 h-[360px] w-[90%] lg:inset-y-0 lg:h-full lg:w-[42%]">
-        <div className="hero-image-shape relative h-full w-full overflow-hidden bg-[#c8d7e8]">
+        <div className="hero-image-shape relative h-full w-full overflow-hidden bg-[#e3d8c6]">
           <img
             src="/profil1.png"
             alt="ST Decor bemutatkozó kép"
             className="h-full w-full object-cover object-[center_15%]"
           />
-          <div className=" pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-linear-to-b from-transparent to-[#f3f8ff] lg:hidden" />
+          <div className=" pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-linear-to-b from-transparent to-[#f7f2ea] lg:hidden" />
         </div>
       </div>
 
@@ -92,7 +92,7 @@ export default function HeroHeader({ children }) {
       >
         <path
           d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z"
-          fill="#ffffff"
+          fill="#fdfaf5"
         />
       </svg>
     </section>

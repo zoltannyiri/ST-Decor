@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", "Didot", "Bodoni MT", Georgia, serif;
+}
+
+html {
+  background-color: #fdfaf5;
+}
+
+body {
+  background-color: #fdfaf5;
+}

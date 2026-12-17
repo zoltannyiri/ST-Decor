@@ -34,7 +34,7 @@ export default function GalleryThumbs({ images, activeIndex, page, onPageChange,
               Összes munka
             </span>
           </div>
-          <p className="font-garamond text-3xl text-[#18263c] sm:text-4xl">
+          <p className="font-display text-3xl text-[#18263c] sm:text-4xl">
             Válassz egy <span className="italic text-[#b39361]">képet</span>
           </p>
         </div>
@@ -64,9 +64,9 @@ export default function GalleryThumbs({ images, activeIndex, page, onPageChange,
                 onClick={() => onSelect(globalIndex)}
                 aria-label={`${image.id}. kép megnyitása`}
                 aria-current={isActive}
-                className={`group relative aspect-[4/5] cursor-pointer overflow-hidden rounded-[16px] bg-[#dde6f0] transition-all duration-300 sm:rounded-[20px] ${
+                className={`group relative aspect-[4/5] cursor-pointer overflow-hidden rounded-[16px] bg-[#e6dccb] transition-all duration-300 sm:rounded-[20px] ${
                   isActive
-                    ? "ring-2 ring-[#c39d4a] ring-offset-2 ring-offset-[#f3f6fa]"
+                    ? "ring-2 ring-[#c39d4a] ring-offset-2 ring-offset-[#f6f1e8]"
                     : "hover:-translate-y-1 hover:shadow-[0_14px_32px_rgba(24,38,60,0.18)]"
                 }`}
               >
@@ -95,7 +95,7 @@ export default function GalleryThumbs({ images, activeIndex, page, onPageChange,
           onClick={() => onPageChange(page - 1)}
           disabled={page === 0}
           aria-label="Előző oldal"
-          className={`${pageButton} border border-[#dfe7f1] bg-white text-[#18263c] hover:border-[#c39d4a] disabled:cursor-not-allowed disabled:opacity-35 disabled:hover:border-[#dfe7f1]`}
+          className={`${pageButton} border border-[#e6dccb] bg-white text-[#18263c] hover:border-[#c39d4a] disabled:cursor-not-allowed disabled:opacity-35 disabled:hover:border-[#e6dccb]`}
         >
           ‹
         </button>
@@ -114,7 +114,7 @@ export default function GalleryThumbs({ images, activeIndex, page, onPageChange,
               className={`${pageButton} ${
                 p === page
                   ? "bg-[#18263c] text-white shadow-[0_8px_22px_rgba(24,38,60,0.2)]"
-                  : "border border-[#dfe7f1] bg-white text-[#18263c] hover:border-[#c39d4a]"
+                  : "border border-[#e6dccb] bg-white text-[#18263c] hover:border-[#c39d4a]"
               }`}
             >
               {p + 1}
@@ -127,7 +127,7 @@ export default function GalleryThumbs({ images, activeIndex, page, onPageChange,
           onClick={() => onPageChange(page + 1)}
           disabled={page === pages - 1}
           aria-label="Következő oldal"
-          className={`${pageButton} border border-[#dfe7f1] bg-white text-[#18263c] hover:border-[#c39d4a] disabled:cursor-not-allowed disabled:opacity-35 disabled:hover:border-[#dfe7f1]`}
+          className={`${pageButton} border border-[#e6dccb] bg-white text-[#18263c] hover:border-[#c39d4a] disabled:cursor-not-allowed disabled:opacity-35 disabled:hover:border-[#e6dccb]`}
         >
           ›
         </button>

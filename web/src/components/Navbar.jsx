@@ -138,7 +138,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="overflow-hidden border-t border-[gray]/10 border-1 bg-linear-to-br from-white via-[#f3f8ff] to-[#dcebff] lg:hidden"
+            className="overflow-hidden border-t border-[gray]/10 border-1 bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf] lg:hidden"
           >
             <div className="flex flex-col items-center gap-6 px-6 py-8">
               {menuItems.map((item) => (

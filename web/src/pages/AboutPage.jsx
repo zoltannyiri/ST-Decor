@@ -12,7 +12,7 @@ export default function AboutPage() {
   }, [])
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-[white] via-[#f3f8ff] to-[#dcebff]">
+    <div className="min-h-screen bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf]">
       <AboutHero />
       <AboutMission />
       <AboutFavorites />

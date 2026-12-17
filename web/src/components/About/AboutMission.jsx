@@ -8,7 +8,7 @@ const values = [
 
 export default function AboutMission() {
   return (
-    <section className="relative overflow-hidden bg-white px-6 py-20 lg:py-28">
+    <section className="relative overflow-hidden bg-[#fdfaf5] px-6 py-20 lg:py-28">
       <div className="mx-auto max-w-5xl">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -25,7 +25,7 @@ export default function AboutMission() {
             <span className="h-px w-10 bg-[#c39d4a]" />
           </div>
 
-          <h2 className="font-garamond text-4xl leading-[1.15] tracking-tight text-[#18263c] sm:text-5xl">
+          <h2 className="font-display text-4xl leading-[1.15] tracking-tight text-[#18263c] sm:text-5xl">
             Egyedivé és stílusossá varázsolni <span className="italic text-[#b39361]">a falaidat</span>
           </h2>
 
@@ -45,12 +45,12 @@ export default function AboutMission() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.55, delay: index * 0.1 }}
-              className="rounded-[24px] border border-[#e8edf3] bg-linear-to-br from-[#f8fbff] to-[#eef5fd] p-8 shadow-[0_12px_35px_rgba(24,38,60,0.06)]"
+              className="rounded-[24px] border border-[#ebe3d5] bg-linear-to-br from-[#faf7f2] to-[#f1eadf] p-8 shadow-[0_12px_35px_rgba(24,38,60,0.06)]"
             >
-              <span className="font-garamond text-3xl italic text-[#c39d4a]">
+              <span className="font-display text-3xl italic text-[#c39d4a]">
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <h3 className="mt-3 font-garamond text-2xl text-[#18263c]">{item.title}</h3>
+              <h3 className="mt-3 font-display text-2xl text-[#18263c]">{item.title}</h3>
               <p className="mt-3 text-[15px] leading-[1.8] text-[#64748b]">{item.text}</p>
             </motion.div>
           ))}

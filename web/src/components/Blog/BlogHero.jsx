@@ -8,10 +8,10 @@ export default function BlogHero() {
   return (
     <section
       id="home"
-      className="relative isolate w-full overflow-hidden bg-linear-to-br from-white via-[#f3f8ff] to-[#dcebff] pb-28 pt-36 lg:pb-40 lg:pt-44"
+      className="relative isolate w-full overflow-hidden bg-linear-to-br from-[#fdfaf5] via-[#f7f2ea] to-[#ebe0cf] pb-28 pt-36 lg:pb-40 lg:pt-44"
     >
       <div className="pointer-events-none absolute -left-32 top-24 h-96 w-96 rounded-full bg-[#eee8df]/70 blur-[100px]" />
-      <div className="pointer-events-none absolute -right-32 top-36 h-96 w-96 rounded-full bg-[#dcebff]/70 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 top-36 h-96 w-96 rounded-full bg-[#ebe0cf]/70 blur-[100px]" />
 
       <motion.div
         initial={{ opacity: 0, y: 30 }}
@@ -27,7 +27,7 @@ export default function BlogHero() {
           <span className="h-px w-10 bg-[#c39d4a]" />
         </div>
 
-        <h1 className="font-garamond text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[1.06] tracking-[-0.035em] text-[#18263c]">
+        <h1 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[1.06] tracking-[-0.035em] text-[#18263c]">
           Fali dekorfestés
           <span className="mt-1 block italic text-[#b39361]">
             Technikák, trendek és előnyök!
@@ -65,7 +65,7 @@ export default function BlogHero() {
         preserveAspectRatio="none"
         aria-hidden="true"
       >
-        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#ffffff" />
+        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#fdfaf5" />
       </svg>
     </section>
   )

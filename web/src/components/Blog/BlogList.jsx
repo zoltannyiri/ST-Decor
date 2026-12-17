@@ -19,7 +19,7 @@ export default function BlogList() {
   return (
     <section
       id="cikkek"
-      className="relative scroll-mt-24 overflow-hidden bg-white px-6 pb-24 pt-10 lg:pb-32 lg:pt-14"
+      className="relative scroll-mt-24 overflow-hidden bg-[#fdfaf5] px-6 pb-24 pt-10 lg:pb-32 lg:pt-14"
     >
       <div className="mx-auto max-w-7xl">
         {/* Kategória szűrő */}
@@ -40,7 +40,7 @@ export default function BlogList() {
                 className={`cursor-pointer rounded-full px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.14em] transition-all duration-300 ${
                   isActive
                     ? "bg-[#18263c] text-white shadow-[0_10px_25px_rgba(24,38,60,0.18)]"
-                    : "border border-[#e4ebf3] bg-[#f8fbff] text-[#375074] hover:border-[#c39d4a] hover:text-[#b39361]"
+                    : "border border-[#e9e0d1] bg-[#faf7f2] text-[#375074] hover:border-[#c39d4a] hover:text-[#b39361]"
                 }`}
               >
                 {category}
@@ -61,7 +61,7 @@ export default function BlogList() {
             {featured && (
               <article
                 onClick={() => navigate(`/blog/${featured.slug}`)}
-                className="group mb-12 grid cursor-pointer overflow-hidden rounded-[28px] border border-[#e8edf3] bg-linear-to-br from-[#f8fbff] via-white to-[#f8f5ef] shadow-[0_18px_55px_rgba(24,38,60,0.08)] transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_26px_70px_rgba(24,38,60,0.13)] lg:mb-16 lg:grid-cols-[1.08fr_0.92fr]"
+                className="group mb-12 grid cursor-pointer overflow-hidden rounded-[28px] border border-[#ebe3d5] bg-linear-to-br from-[#faf7f2] via-[#fdfaf5] to-[#f8f5ef] shadow-[0_18px_55px_rgba(24,38,60,0.08)] transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_26px_70px_rgba(24,38,60,0.13)] lg:mb-16 lg:grid-cols-[1.08fr_0.92fr]"
               >
                 <div className="relative overflow-hidden bg-[#eee8df]">
                   <img
@@ -82,7 +82,7 @@ export default function BlogList() {
                       <span>{featured.readTime}</span>
                     </div>
 
-                    <h2 className="mt-5 font-garamond text-3xl leading-[1.15] tracking-tight text-[#18263c] transition-colors duration-300 group-hover:text-[#b39361] sm:text-4xl">
+                    <h2 className="mt-5 font-display text-3xl leading-[1.15] tracking-tight text-[#18263c] transition-colors duration-300 group-hover:text-[#b39361] sm:text-4xl">
                       {featured.title}
                     </h2>
 
@@ -91,11 +91,11 @@ export default function BlogList() {
                     </p>
                   </div>
 
-                  <div className="mt-8 flex items-center justify-between border-t border-[#e8edf3] pt-6">
+                  <div className="mt-8 flex items-center justify-between border-t border-[#ebe3d5] pt-6">
                     <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#18263c] transition-colors duration-300 group-hover:text-[#b39361]">
                       Teljes cikk elolvasása
                     </span>
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#dce5f0] text-lg text-[#18263c] transition-all duration-300 group-hover:translate-x-1 group-hover:border-[#c39d4a] group-hover:bg-[#18263c] group-hover:text-white">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#e6dccb] text-lg text-[#18263c] transition-all duration-300 group-hover:translate-x-1 group-hover:border-[#c39d4a] group-hover:bg-[#18263c] group-hover:text-white">
                       →
                     </span>
                   </div>
@@ -113,7 +113,7 @@ export default function BlogList() {
                   viewport={{ once: true, amount: 0.12 }}
                   transition={{ duration: 0.55, delay: index * 0.06 }}
                   onClick={() => navigate(`/blog/${post.slug}`)}
-                  className="group flex cursor-pointer flex-col overflow-hidden rounded-[24px] border border-[#e8edf3] bg-white shadow-[0_12px_40px_rgba(24,38,60,0.06)] transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_22px_55px_rgba(24,38,60,0.12)]"
+                  className="group flex cursor-pointer flex-col overflow-hidden rounded-[24px] border border-[#ebe3d5] bg-white shadow-[0_12px_40px_rgba(24,38,60,0.06)] transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_22px_55px_rgba(24,38,60,0.12)]"
                 >
                   <div className="relative overflow-hidden bg-[#eee8df]">
                     <img
@@ -136,7 +136,7 @@ export default function BlogList() {
                         <span>{post.readTime}</span>
                       </div>
 
-                      <h3 className="mt-3.5 font-garamond text-2xl leading-[1.22] text-[#18263c] transition-colors duration-300 group-hover:text-[#b39361]">
+                      <h3 className="mt-3.5 font-display text-2xl leading-[1.22] text-[#18263c] transition-colors duration-300 group-hover:text-[#b39361]">
                         {post.title}
                       </h3>
 
@@ -145,7 +145,7 @@ export default function BlogList() {
                       </p>
                     </div>
 
-                    <div className="mt-6 flex items-center gap-3 border-t border-[#eef2f7] pt-5 text-[11px] font-semibold uppercase tracking-[0.15em] text-[#18263c] transition-colors duration-300 group-hover:text-[#b39361]">
+                    <div className="mt-6 flex items-center gap-3 border-t border-[#efe8dc] pt-5 text-[11px] font-semibold uppercase tracking-[0.15em] text-[#18263c] transition-colors duration-300 group-hover:text-[#b39361]">
                       <span>Elolvasom</span>
                       <span className="text-base transition-transform duration-300 group-hover:translate-x-1.5">
                         →

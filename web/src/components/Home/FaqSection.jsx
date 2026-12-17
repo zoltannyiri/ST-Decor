@@ -29,11 +29,11 @@ export default function FaqSection() {
   return (
     <section
       id="gyik"
-      className="relative overflow-hidden bg-white px-6 py-24 lg:py-32"
+      className="relative overflow-hidden bg-[#fdfaf5] px-6 py-24 lg:py-32"
     >
       {/* finom háttér */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute left-[-120px] top-20 h-72 w-72 rounded-full bg-[#dcebff]/40" />
+        <div className="absolute left-[-120px] top-20 h-72 w-72 rounded-full bg-[#ebe0cf]/40" />
         <div className="absolute right-[-120px] bottom-10 h-72 w-72 rounded-full bg-[#eee8df]/70" />
       </div>
 
@@ -54,7 +54,7 @@ export default function FaqSection() {
             <span className="h-px w-10 bg-[#c39d4a]" />
           </div>
 
-          <h2 className="font-garamond text-5xl tracking-tight text-[#18263c] sm:text-6xl">
+          <h2 className="font-display text-5xl tracking-tight text-[#18263c] sm:text-6xl">
             GY.I.K.
           </h2>
         </motion.div>
@@ -71,7 +71,7 @@ export default function FaqSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.55, delay: index * 0.06 }}
-                className="overflow-hidden rounded-[24px] border border-[#e8edf3] bg-white/90 shadow-[0_12px_35px_rgba(24,38,60,0.06)] backdrop-blur-sm"
+                className="overflow-hidden rounded-[24px] border border-[#ebe3d5] bg-white/90 shadow-[0_12px_35px_rgba(24,38,60,0.06)] backdrop-blur-sm"
               >
                 <button
                   type="button"
@@ -80,7 +80,7 @@ export default function FaqSection() {
                   className={`
                     flex w-full items-center justify-between gap-6
                     px-6 py-5 text-left transition-all duration-300 sm:px-8
-                    ${isOpen ? "bg-[#18263c] text-white" : "bg-white text-[#18263c] hover:bg-[#f8fbff]"}
+                    ${isOpen ? "bg-[#18263c] text-white" : "bg-white text-[#18263c] hover:bg-[#faf7f2]"}
                   `}
                 >
                   <span className="text-lg font-semibold leading-snug sm:text-xl">
@@ -93,7 +93,7 @@ export default function FaqSection() {
                       border transition-all duration-300
                       ${isOpen
                         ? "border-white/20 bg-white/10"
-                        : "border-[#d9e3ef] bg-[#f8fbff]"}
+                        : "border-[#e6dccb] bg-[#faf7f2]"}
                     `}
                   >
                     <svg

@@ -17,7 +17,7 @@ export default function WelcomePage() {
     <div className="min-h-screen bg-[#080d16] flex flex-col justify-center items-center">
 
       <motion.h1
-        className="text-xl font-bold text-[#d0d1d3] font-garamond"
+        className="text-xl font-bold text-[#d0d1d3] font-display"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1 }}

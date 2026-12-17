@@ -5,7 +5,7 @@ export default function AboutInspiration() {
   const navigate = useNavigate()
 
   return (
-    <section className="relative overflow-hidden bg-linear-to-b from-[#f3f8ff] via-[#eef5fd] to-[#dcebff] px-6 pb-32 pt-28 lg:pb-48 lg:pt-44">
+    <section className="relative overflow-hidden bg-linear-to-b from-[#f7f2ea] via-[#f1eadf] to-[#ebe0cf] px-6 pb-32 pt-28 lg:pb-48 lg:pt-44">
       {/* Felső ív */}
       <svg
         className="pointer-events-none absolute left-0 top-[-1px] z-10 h-10 w-full lg:h-24"
@@ -23,7 +23,7 @@ export default function AboutInspiration() {
         preserveAspectRatio="none"
         aria-hidden="true"
       >
-        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#ffffff" />
+        <path d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z" fill="#fdfaf5" />
       </svg>
 
       <div className="pointer-events-none absolute -right-32 top-40 h-96 w-96 rounded-full bg-[#c39d4a]/10 blur-[100px]" />
@@ -38,7 +38,7 @@ export default function AboutInspiration() {
           className="relative mx-auto w-full max-w-sm lg:max-w-none"
         >
           <div className="absolute -bottom-5 -left-5 h-full w-full rounded-[28px] border border-[#c39d4a]/40" />
-          <div className="relative overflow-hidden rounded-[28px] border border-[#e8edf3] bg-white p-2.5 shadow-[0_22px_60px_rgba(24,38,60,0.12)] sm:p-3">
+          <div className="relative overflow-hidden rounded-[28px] border border-[#ebe3d5] bg-white p-2.5 shadow-[0_22px_60px_rgba(24,38,60,0.12)] sm:p-3">
             <img
               src="/logo_rolam.webp"
               alt="ST Design Decor logó"
@@ -62,7 +62,7 @@ export default function AboutInspiration() {
             </span>
           </div>
 
-          <p className="border-l-2 border-[#c39d4a] pl-6 font-garamond text-3xl italic leading-snug text-[#18263c] sm:text-4xl">
+          <p className="border-l-2 border-[#c39d4a] pl-6 font-display text-3xl italic leading-snug text-[#18263c] sm:text-4xl">
             „Minden művész először egy amatőr volt..."
           </p>
 

@@ -34,17 +34,17 @@ const mapEmbed =
 export default function ContactSection({ showSocials = false }) {
   return (
     <section
-      id="kapcsolat"
+      // id="kapcsolat"
       className="
         relative scroll-mt-20 overflow-hidden
         bg-linear-to-br
-        from-[#f8f5ef] via-[#f3f6fa] to-[#e8eff7]
+        from-[#f8f5ef] via-[#f6f1e8] to-[#eee6d9]
         px-5 py-24 sm:px-6 lg:py-32
       "
     >
       {/* Finom háttérfények */}
       <div className="pointer-events-none absolute -left-32 top-0 h-96 w-96 rounded-full bg-[#c39d4a]/10 blur-[100px]" />
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-[#dcebff]/60 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-[#ebe0cf]/60 blur-[100px]" />
 
       <div className="relative mx-auto max-w-7xl">
 
@@ -60,7 +60,7 @@ export default function ContactSection({ showSocials = false }) {
             Kapcsolat
           </p>
 
-          <h2 className="font-garamond text-4xl leading-tight text-[#18263c] sm:text-5xl lg:text-6xl">
+          <h2 className="font-display text-4xl leading-tight text-[#18263c] sm:text-5xl lg:text-6xl">
             Alkossunk együtt valami
             <span className="block italic text-[#b39361]">
               különlegeset!
@@ -103,7 +103,7 @@ export default function ContactSection({ showSocials = false }) {
 
               <h3
                 className="
-                  mt-10 max-w-md font-garamond
+                  mt-10 max-w-md font-display
                   text-2xl leading-[1.06] tracking-tight
                   sm:text-2xl lg:text-[2.5rem]
                 "
@@ -267,7 +267,7 @@ export default function ContactSection({ showSocials = false }) {
                 <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-[#b39361]">
                   Térkép
                 </p>
-                <p className="mt-1 font-garamond text-2xl text-[#18263c]">
+                <p className="mt-1 font-display text-2xl text-[#18263c]">
                   Oroszlány környéke
                 </p>
               </div>

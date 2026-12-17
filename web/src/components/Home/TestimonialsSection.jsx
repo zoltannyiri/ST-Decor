@@ -25,7 +25,7 @@ export default function TestimonialsSection() {
       className="
         relative overflow-hidden
         bg-linear-to-b
-        from-[#f3f8ff] via-[#f5f3ef] to-[#e8eff7]
+        from-[#f7f2ea] via-[#f5f3ef] to-[#eee6d9]
         px-6 py-24 lg:py-32
       "
     >
@@ -54,7 +54,7 @@ export default function TestimonialsSection() {
             Visszajelzések
           </p> */}
 
-          <h2 className="font-garamond text-5xl text-[#18263c] sm:text-6xl">
+          <h2 className="font-display text-5xl text-[#18263c] sm:text-6xl">
             Rólunk <span className="italic text-[#b39361]">mondták</span>
           </h2>
         </motion.div>
@@ -88,7 +88,7 @@ export default function TestimonialsSection() {
                 aria-hidden="true"
                 className="
                   absolute right-8 top-3
-                  font-garamond text-8xl
+                  font-display text-8xl
                   leading-none text-[#c39d4a]/15
                 "
               >
@@ -145,7 +145,7 @@ export default function TestimonialsSection() {
       >
         <path
           d="M0 110 Q960 -20 1920 110 L1920 160 L0 160 Z"
-          fill="#ffffff"
+          fill="#fdfaf5"
         />
       </svg>
     </section>
