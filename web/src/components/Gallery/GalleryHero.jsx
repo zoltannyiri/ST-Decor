@@ -63,9 +63,9 @@ export default function GalleryHero() {
         >
           <div className="mb-6 flex items-center justify-center gap-4 lg:justify-start">
             <span className="h-px w-10 bg-[#c39d4a]" />
-            <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#6c82a8]">
+            {/* <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#6c82a8]">
               Galéria
-            </span>
+            </span> */}
           </div>
 
           <h1 className="font-display text-[clamp(2.6rem,5.2vw,4.4rem)] leading-[1.05] tracking-[-0.035em] text-[#18263c]">

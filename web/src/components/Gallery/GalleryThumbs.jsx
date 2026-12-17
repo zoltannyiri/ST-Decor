@@ -34,9 +34,6 @@ export default function GalleryThumbs({ images, activeIndex, page, onPageChange,
               Összes munka
             </span>
           </div>
-          <p className="font-display text-3xl text-[#18263c] sm:text-4xl">
-            Válassz egy <span className="italic text-[#b39361]">képet</span>
-          </p>
         </div>
 
         <p className="shrink-0 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#6c82a8]">

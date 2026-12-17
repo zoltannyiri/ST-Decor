@@ -19,16 +19,16 @@ export default function GalleryMaterials() {
     <section className="relative overflow-hidden bg-[#fdfaf5] px-6 pb-16 pt-12 lg:pb-24 lg:pt-16">
       <div className="mx-auto max-w-6xl">
         <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="mx-auto max-w-2xl text-center">
-          <div className="mb-5 flex items-center justify-center gap-4">
+          {/* <div className="mb-5 flex items-center justify-center gap-4">
             <span className="h-px w-10 bg-[#c39d4a]" />
             <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#b39361]">
               Anyagok és hatások
             </span>
             <span className="h-px w-10 bg-[#c39d4a]" />
-          </div>
+          </div> */}
 
           <h2 className="font-display text-4xl leading-[1.15] tracking-tight text-[#18263c] sm:text-5xl">
-            Színek, formák <span className="italic text-[#b39361]">végtelen világa</span>
+            Színek, formák végtelen világa<span className="italic text-[#b39361]"></span>
           </h2>
         </motion.div>
 
@@ -89,8 +89,8 @@ export default function GalleryMaterials() {
 
             <div className="relative grid items-center gap-6 lg:grid-cols-[1fr_1fr] lg:gap-14">
               <h3 className="font-display text-3xl leading-tight sm:text-4xl">
-                Unod a csempét és valami igazán{" "}
-                <span className="italic text-[#e3c883]">különlegesre vágysz?</span>
+                Unod a csempét és valami igazán különlegesre vágysz?
+                {/* <span className="italic text-[#e3c883]"></span> */}
               </h3>
 
               <div className="space-y-4 text-[15px] leading-[1.8] text-white/75">

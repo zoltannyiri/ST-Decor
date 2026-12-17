@@ -55,7 +55,7 @@ export default function TestimonialsSection() {
           </p> */}
 
           <h2 className="font-display text-5xl text-[#18263c] sm:text-6xl">
-            Rólunk <span className="italic text-[#b39361]">mondták</span>
+            <span className="italic text-[#b39361]">Rólunk mondták</span>
           </h2>
         </motion.div>
 

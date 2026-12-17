@@ -17,9 +17,9 @@ export default function AboutHero() {
         >
           <div className="mb-7 flex items-center gap-3">
             <span className="h-px w-9 bg-[#c39d4a]" />
-            <span className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#6c82a8]">
+            {/* <span className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#6c82a8]">
               Rólam
-            </span>
+            </span> */}
           </div>
 
           <h1 className="font-display text-[clamp(2.4rem,4.5vw,4rem)] leading-[1.08] tracking-[-0.035em] text-[#18263c]">

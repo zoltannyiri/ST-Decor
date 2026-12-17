@@ -54,9 +54,9 @@ export default function FaqSection() {
             <span className="h-px w-10 bg-[#c39d4a]" />
           </div>
 
-          <h2 className="font-display text-5xl tracking-tight text-[#18263c] sm:text-6xl">
+          {/* <h2 className="font-display text-5xl tracking-tight text-[#18263c] sm:text-6xl">
             GY.I.K.
-          </h2>
+          </h2> */}
         </motion.div>
 
         {/* accordion */}
@@ -78,7 +78,7 @@ export default function FaqSection() {
                   onClick={() => toggleItem(index)}
                   aria-expanded={isOpen}
                   className={`
-                    flex w-full items-center justify-between gap-6
+                    flex w-full items-center justify-between gap-6 cursor-pointer
                     px-6 py-5 text-left transition-all duration-300 sm:px-8
                     ${isOpen ? "bg-[#18263c] text-white" : "bg-white text-[#18263c] hover:bg-[#faf7f2]"}
                   `}

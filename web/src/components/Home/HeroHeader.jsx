@@ -13,9 +13,9 @@ export default function HeroHeader({ children }) {
               {/* Kategória */}
               <div className="mb-7 flex items-center gap-3">
                 <span className="h-px w-9 bg-[#c39d4a]" />
-                <span className="hidden lg:block text-[10px] font-semibold uppercase tracking-[0.28em] text-[#6c82a8]">
+                {/* <span className="hidden lg:block text-[10px] font-semibold uppercase tracking-[0.28em] text-[#6c82a8]">
                   ST DECOR · DEKORFESTÉS
-                </span>
+                </span> */}
               </div>
 
               {/* Főcím */}
@@ -42,10 +42,7 @@ export default function HeroHeader({ children }) {
                     behavior: "smooth",
                   })
                 }
-                className="cursor-pointer group mt-9 inline-flex items-center justify-center gap-7 rounded-full bg-[#18263c] px-7 py-4 text-[11px] font-semibold uppercase 
-                  tracking-[0.12em]
-                  text-white shadow-[0_10px_30px_rgba(24,38,60,0.15)] transition-all duration-300
-                  hover:-translate-y-1 hover:bg-[#375074] hover:shadow-[0_15px_35px_rgba(24,38,60,0.2)]">
+                className="cursor-pointer mt-9 inline-flex items-center gap-2 rounded-lg bg-[#b39361] px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#836c47] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 active:scale-[0.99]">
                     Kérj visszahívást
 
                 <svg

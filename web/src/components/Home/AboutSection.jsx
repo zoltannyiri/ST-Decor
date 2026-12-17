@@ -35,14 +35,14 @@ export default function AboutSection() {
           {/* Szekciófelirat */}
           <div className="mb-7 flex items-center gap-4">
             <span className="h-px w-10 bg-[#c39d4a]" />
-            <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#b39361]">
+            {/* <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#b39361]">
               Az ST Decor világa
-            </span>
+            </span> */}
           </div>
 
           {/* Főcím */}
           <h2 className="font-display text-5xl leading-[1.1] tracking-tight text-[#18263c] sm:text-6xl">
-            Sziasztok<span className="text-[#c39d4a]">!</span>
+            Sziasztok!
           </h2>
 
           {/* Bevezető */}
@@ -145,12 +145,12 @@ export default function AboutSection() {
         className="relative min-w-0 lg:pt-8"
       >
         {/* Galéria fejléc */}
-        <div className="mb-8 flex items-center gap-4">
+        {/* <div className="mb-8 flex items-center gap-4">
           <span className="h-px w-10 bg-[#c39d4a]" />
           <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#b39361]">
             Részletek a munkáimból
           </span>
-        </div>
+        </div> */}
 
         {/* Képek */}
         <div className="flex flex-col gap-10 lg:gap-14">
