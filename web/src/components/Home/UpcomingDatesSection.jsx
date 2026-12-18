@@ -48,26 +48,22 @@ export default function UpcomingDatesSection() {
           className="overflow-hidden rounded-[28px] border border-[#ebe3d5] bg-white shadow-[0_18px_55px_rgba(24,38,60,0.08)]"
         >
           <div className="flex flex-wrap items-center justify-between gap-3 bg-[#18263c] px-6 py-4 text-white sm:px-8">
-            <div className="flex items-center gap-2.5">
-              <span className="h-2 w-2 rounded-full bg-[#c39d4a]" />
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#e3c883]">
-                Élő időpontfoglaló
-              </span>
-            </div>
-
-            <a
-              href={MINUP_BOOK_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/80 transition-colors hover:text-[#e3c883]"
-            >
-              Megnyitás külön ablakban
-              <span aria-hidden="true">↗</span>
+            
+            <a href={MINUP_BOOK_URL} target="_blank" rel="noopener noreferrer" 
+              className="inline-flex h-9 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-lg border border-neutral-200 bg-white px-3.5 
+                text-sm font-medium whitespace-nowrap text-neutral-950 shadow-xs transition-colors duration-150 hover:bg-neutral-50 focus-visible:outline-2 
+                focus-visible:outline-offset-2 focus-visible:outline-zinc-950 active:bg-neutral-100 disabled:cursor-not-allowed disabled:opacity-50 aria-busy:cursor-progress 
+                aria-disabled:cursor-not-allowed aria-disabled:opacity-50 motion-safe:active:translate-y-px motion-reduce:transition-none dark:border-neutral-700 
+                dark:bg-neutral-900 dark:text-neutral-50 dark:hover:bg-neutral-800 dark:focus-visible:outline-zinc-50 dark:active:bg-neutral-700">Foglalás az eredeti oldalon
+              <svg className="size-4 shrink-0 text-neutral-600 dark:text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
             </a>
           </div>
 
           <iframe
-            title="Stipkovits Tímea – Online időpontfoglalás"
+            title="Stipkovits Tímea - Online időpontfoglalás"
             src={MINUP_EMBED_URL}
             loading="lazy"
             className="block h-[680px] w-full border-0 bg-white sm:h-[740px]"
