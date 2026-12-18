@@ -24,18 +24,29 @@ export default function AboutHero() {
 
           <h1 className="font-display text-[clamp(2.4rem,4.5vw,4rem)] leading-[1.08] tracking-[-0.035em] text-[#18263c]">
             Kedves látogató!
-            <span className="block italic text-[#b39361]">Stipkovits Tímea vagyok.</span>
+            <span className="block text-[#b39361]">Stipkovits Tímea vagyok, szobafestő / dekorfestő.</span>
           </h1>
 
           <p className="mt-6 max-w-lg text-base font-medium leading-relaxed text-[#375074] sm:text-lg">
-            Köszönöm, hogy felkerested az oldalam!
+            Köszönöm, hogy felkerested az oldalamat!
           </p>
 
           <p className="mt-4 max-w-lg text-sm leading-[1.9] text-[#64748b] sm:text-base">
             Néhány éve kerültem először kapcsolatba a dekorfalak világával, ami azonnal
-            magával ragadott. Azóta több képzésen vettem részt, és jelenleg is folyamatosan
-            képzem magam.
+            magával ragadott. Azóta szenvedéllyé vált számomra, hogy a falak ne csak üres felületek legyenek, hanem egy otthon hangulatát, 
+            stílusát és egyéniségét tükrözzék.
+
+            
           </p>
+
+          
+          <p className="mt-4 max-w-lg text-sm leading-[1.9] text-[#64748b] sm:text-base">
+            Munkám során ötvözöm a hagyományos festési technikákat a modern dekoranyagokkal, hogy különleges textúrákat, finom fényjátékokat és egyedi mintákat hozzak létre.
+            Hiszem, hogy egy jól megtervezett dekorfal nemcsak szép, hanem érzést is ad: melegséget, eleganciát vagy épp lendületet visz a térbe.
+
+
+          </p>
+
         </motion.div>
 
         <motion.div
