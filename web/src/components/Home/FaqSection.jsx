@@ -10,12 +10,12 @@ const faqs = [
   {
     question: "Mennyibe kerül?",
     answer:
-      "A falfelület bonyolultságától és a felhasznált anyagoktól függően 8-30 000 Ft/m2. Ez tartalmazza a felhasznált anyagok árát és a munkadíjat is. Minden esetben egyedi árajánlat készül.",
+      "Általában 8 000 - 30 000 Ft/m² között mozog az ár, amely az anyagköltséget és a munkadíjat is tartalmazza. Minden projekt egyedi, ezért személyre szabott árajánlatot adok.",
   },
   {
     question: "Mennyi idő egy ilyen alkotás elkészítése?",
     answer:
-      "A kivitelezés átlagosan 1-3 napot vesz igénybe a felület nagyságától és bonyolultságától függően.",
+      "A kivitelezés átlagosan 1-3 napot vesz igénybe, a felület nagyságától és bonyolultságától függően.",
   },
 ]
 
