@@ -54,13 +54,13 @@ export default function ShortAboutSection() {
           </h2>
 
           <p className="mt-6 text-lg font-medium leading-[1.8] text-[#375074]">
-            Stipkovits Tímea vagyok, az ST Design Decor létrehozója.
+            Megosztanék veletek néhány gondolatot a sokak által kedvelt dekorfalakról.
           </p>
 
           <p className="mt-4 text-[15px] leading-[1.9] text-[#64748b] sm:text-base">
-            Két nagy olasz gyártó prémium minőségű anyagait használom, mert számomra minden
-            munkánál fontos a precizitás, a tartósság és az, hogy a végeredmény valóban
-            tükrözze az egyéniségedet.
+            Az ilyen típusú falak nálunk is egyre népszerűbbek, aminek én személy szerint nagyon örülök! 
+            Különleges atmoszférát teremtenek bármilyen térben a kézzel festett, egyedi mintázatukkal és a fal síkjából előbukkanó, 
+            különlegesen fénylő részleteikkel.
           </p>
 
           <blockquote className="my-8 border-l-2 border-[#c39d4a] bg-[#f7f2ea] px-6 py-6 sm:px-8">
@@ -69,6 +69,19 @@ export default function ShortAboutSection() {
               és kivitelezett EGYEDI dekorfalból CSAK EGY VAN!
             </p>
           </blockquote>
+
+          <p className="mt-4 text-[15px] leading-[1.9] text-[#64748b] sm:text-base">
+            Aki egyszer közelről megcsodálja, azt biztosan magával ragadja különleges világuk.
+            Otthonunkat, környezetünket teljesen egyedivé, személyessé tehetjük egy-egy ilyen alkotással.
+            Legyen szó kül- vagy beltérről, akár vizes helyiségről - konyhában csempe helyett is nagyon jól mutat.
+            A mai modern trendekhez éppúgy igazítható, mint egy klasszikus, visszafogott stílushoz.
+            Üzlethelyiségben kialakított dekorfal trendi szelfi-falként is működhet. A vevők és vendégek szívesen osztanak meg ilyen fotókat a közösségi médiában.
+            Fotóstúdió háttereként is remekül használható, akár cserélhető falpanelként is.
+            Mi kell ahhoz, hogy neked is legyen egy szuper dekorfalad?
+            Elhatározás, nyitottság és néhány négyzetméter szabad falfelület.
+            Ha mindez megvan, pár nap alatt, kosz és különösebb felfordulás nélkül megváltoztathatod otthonod, irodád vagy üzlethelyiséged hangulatát.
+            Légy egyedi, tűnj ki a tömegből!
+          </p>
 
           <div className="flex flex-wrap items-center justify-between gap-6 border-t border-[#ebe3d5] pt-7">
             <div>

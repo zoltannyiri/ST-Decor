@@ -68,16 +68,9 @@ export default function PathsSection() {
           transition={{ duration: 0.7 }}
           className="mb-12 text-center lg:mb-16"
         >
-          <div className="mb-4 flex items-center justify-center gap-4">
-            <span className="h-px w-10 bg-[#c39d4a]" />
-            <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#b39361]">
-              Válaszd ki az irányt
-            </span>
-            <span className="h-px w-10 bg-[#c39d4a]" />
-          </div>
 
           <h2 className="font-display text-4xl leading-[1.12] tracking-tight text-[#18263c] sm:text-5xl">
-            Miben segíthetek <span className="italic text-[#b39361]">neked?</span>
+            <span className=" text-[#b39361]">Miben segíthetek?</span>
           </h2>
         </motion.div>
 
