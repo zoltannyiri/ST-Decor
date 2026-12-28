@@ -7,6 +7,7 @@ import TestimonialsSection from "../components/Home/TestimonialsSection"
 import ShortAboutSection from "../components/Home/ShortAboutSection"
 import FaqSection from "../components/Home/FaqSection"
 import ContactSection from "../components/Home/ContactSection"
+import PriceSection from "../components/Home/PricingSection"
 
 export default function HomePage() {
   return (
@@ -16,6 +17,7 @@ export default function HomePage() {
       <TrustBarSection />
       <SelectedWorksSection />
       <UpcomingDatesSection />
+      <PriceSection />
       <TestimonialsSection />
       <ShortAboutSection />
       <FaqSection />
