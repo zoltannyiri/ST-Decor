@@ -5,7 +5,7 @@ const favorites = [
   "Betonhatású falak",
   "Rozsdahatású falak",
   "Fémhatású falak",
-  "Mikrocement",
+  "Ásványi felületek",
   "Stencilek",
 ]
 
@@ -43,9 +43,8 @@ export default function AboutFavorites() {
           </h2>
 
           <p className="mt-6 text-[15px] leading-[1.9] text-[#64748b] sm:text-base">
-            Kedvenceim közé tartoznak a minimalista stílusú, a beton-, rozsda-, fémhatású
-            falak, a mikrocement, de szívesen dolgozom stencilekkel is. Kérj bátran egyedi
-            ajánlatot, és varázsoljuk együtt még szebbé a tereidet!
+            Kedvenceim közé tartoznak a minimalista stílusú, a beton-, rozsda- és fémhatású
+            falak, az ásványi felületek, valamint a stenciles minták, amelyekkel izgalmas, karakteres tereket lehet teremteni.
           </p>
         </motion.div>
 
