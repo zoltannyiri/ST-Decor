@@ -68,16 +68,12 @@ export default function AboutInspiration() {
 
           <div className="mt-8 space-y-5 text-[15px] leading-[1.9] text-[#64748b] sm:text-base">
             <p>
-              Az évek során számos elégedett ügyféllel dolgoztam együtt, akiknél a személyre
-              szabott, kreatív megoldások mindig különleges hangulatot teremtettek. Legyen szó
-              egy letisztult nappaliról, egy bohém hálószobáról vagy egy gyerekszoba vidám
-              színeiről, minden projektet úgy kezelek, mintha a saját otthonom lenne.
+              Az évek során számos elégedett ügyféllel dolgoztam együtt, akiknél a személyre szabott, 
+              kreatív megoldásokkal különleges hangulatot teremtettem otthonukban.
             </p>
             <p>
-              Számomra a festés nem csupán munka, hanem művészet, amely életet lehel a falakba,
-              és egyedivé varázsolja a tereket. Engedd, hogy együtt megvalósítsuk az
-              elképzeléseidet, és olyan környezetet teremtsünk, amelyben igazán otthon érzed
-              magad!
+              Számomra a festés nem csupán munka, hanem művészet, amely életet lehel a falakba, 
+              és egyedivé varázsolja a környezetedet. Bízom benne, hogy hamarosan a te otthonodban is alkothatok!
             </p>
           </div>
 
