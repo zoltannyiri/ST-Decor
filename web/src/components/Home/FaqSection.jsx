@@ -5,12 +5,12 @@ const faqs = [
   {
     question: "Vizes helyiségben is alkalmazható?",
     answer:
-      "Megfelelő előkészítés és védőbevonat alkalmazásával ideális nedves helyiségekben is.",
+      "Igen, de ilyen esetben egy védőréteget is felviszünk, ami megvédi a falat a párától.",
   },
   {
     question: "Mennyibe kerül?",
     answer:
-      "Általában 8 000 - 30 000 Ft/m² között mozog az ár, amely az anyagköltséget és a munkadíjat is tartalmazza. Minden projekt egyedi, ezért személyre szabott árajánlatot adok.",
+      "A falfelület bonyolultságától és a felhasznált anyagoktól függően 8 000-30 000 Ft/m². Ez tartalmazza a felhasznált anyagok árát és a munkadíjat is. Minden esetben egyedi árajánlat készül.",
   },
   {
     question: "Mennyi idő egy ilyen alkotás elkészítése?",
