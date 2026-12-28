@@ -3,7 +3,7 @@ import { motion } from "motion/react"
 const values = [
   { title: "Precizitás", text: "Minden munkámnál a részletekre is odafigyelek." },
   { title: "Minőségi anyagok", text: "Két nagy olasz gyártó prémium anyagait használom." },
-  { title: "Egyéniség", text: "A végeredmény valóban tükrözze az egyéniségedet." },
+  { title: "Egyéniség", text: "A végeredmény valóban tükrözi az egyéniségedet." },
 ]
 
 export default function AboutMission() {
@@ -26,14 +26,12 @@ export default function AboutMission() {
           </div>
 
           <h2 className="font-display text-4xl leading-[1.15] tracking-tight text-[#18263c] sm:text-5xl">
-            Egyedivé és stílusossá varázsolni <span className="italic text-[#b39361]">a falaidat</span>
+            Egyedivé és stílusossá varázsolni a falaidat
           </h2>
 
           <p className="mx-auto mt-7 max-w-3xl text-[15px] leading-[1.9] text-[#64748b] sm:text-base">
             Legyen szó modern mintákról, klasszikus dekorációkról vagy akár egyedi
-            elképzelésekről, kreativitásommal és szakértelmemmel segítek megvalósítani
-            álmaidat. Minden munkám során fontosnak tartom a precizitást, a minőségi anyagok
-            használatát és azt, hogy a végeredmény valóban tükrözze az egyéniségedet.
+            elképzelésekről, kreativitásommal és szakmai tapasztalatommal segítek megvalósítani az álmaidat.
           </p>
         </motion.div>
 
