@@ -39,6 +39,11 @@ export default function Navbar() {
       return
     }
 
+    if (id === "kapcsolat") {
+      navigate("/kapcsolat")
+      return
+    }
+
     if (id === "home" && pathname !== "/") {
       navigate("/")
       return

@@ -11,6 +11,7 @@ import BlogPage from './pages/BlogPage'
 import BlogPostPage from './pages/BlogPostPage'
 import Navbar from './components/Navbar'
 import MobileActionBar from './components/Home/MobileActionBar'
+import ContactPage from './pages/ContactPage'
 
 function App() {
 
@@ -68,6 +69,7 @@ function App() {
         <Route path="/galeria" element={<GalleryPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<BlogPostPage />} />
+        <Route path="/kapcsolat" element={<ContactPage />} />
       </Routes>
     </Router>
   )
